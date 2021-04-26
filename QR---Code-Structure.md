@@ -5,4 +5,4 @@
 * how can it be stored in the data structure
 
 
-Add useful information about the QR code system
+Add useful information about the QR code
