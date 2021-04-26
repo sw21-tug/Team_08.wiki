@@ -1,6 +1,7 @@
-Basic Wiki
-<img src="https://github.com/sw21-tug/Team_08/blob/develop/images/proposal.png" alt="Logo" width="200" class="center"/>
+<img src="https://github.com/sw21-tug/Team_08/blob/develop/images/proposal.png" alt="Logo" width="200" />
 
+Wiki
 
-
-* A [basic overview](Basic-Service-Structure) of the services
+* [Basic overview](Basic-Service-Structure) of the services
+* [Mobile Application](Mobile-Application)
+* [QR Code Structure](QR---Code-Structure)
