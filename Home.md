@@ -1,4 +1,4 @@
-![Overview](../blob/develop/images/proposal.png)
+![Overview](/blob/develop/images/proposal.png)
 
 Basic Wiki
 
