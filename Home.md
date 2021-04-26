@@ -1,2 +1,3 @@
 Basic Wiki
-more info will follow
+
+* A basic overview of the system and services
