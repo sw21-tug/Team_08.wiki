@@ -1,0 +1,8 @@
+### Screen with the settings of the application
+
+![settings_screen](https://user-images.githubusercontent.com/8937129/116377875-e849e780-a811-11eb-9865-1c1fdc060209.png)
+
+
+Consists of: 
+* User Login
+* Language Switch
