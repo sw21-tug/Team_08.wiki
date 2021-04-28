@@ -5,4 +5,4 @@
 Mockup of the three basic screens. 
 1. take a picture, scan for QR code
 2. display the data from the link
-3. set login for authenticated access, For updated mockup please see * [Settings Screen](Settings-Screen) 
+3. set login for authenticated access, For updated mockup please see [Settings Screen](Settings-Screen) 
