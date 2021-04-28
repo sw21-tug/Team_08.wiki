@@ -7,3 +7,12 @@ Due to mockup limitations, the dropdown changes size dynamically (default dropdo
 Consists of: 
 * User Login
 * Language Switch
+
+### Translations: 
+* Settings - Настройки
+* Username - имя пользователя
+* Password - пароль
+* Login    - авторизоваться
+* Language - язык
+* English  - английский
+* Russian  - русский
