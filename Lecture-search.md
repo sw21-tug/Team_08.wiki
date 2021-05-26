@@ -1,6 +1,4 @@
 ## Lecture Search
-![lecture_list](https://user-images.githubusercontent.com/8937129/119579053-ef86f580-bdbd-11eb-89db-16ddb10ad7fb.png)
+![lecture_list](https://user-images.githubusercontent.com/8937129/119630169-fab64180-be0e-11eb-9468-584fbd668f90.png)
 
 Mockup for the lecture search screen
-
-## TODO: new mockup with new design
